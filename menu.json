@@ -1,0 +1,50 @@
+[
+ {
+    "id": 1,  
+    "name": "Buscar",
+    "subMenu": [
+        {
+        "id": 2,  
+        "name": "Google",
+        "url": "https://google.com"
+        },
+        {
+        "id": 3,  
+        "name": "Bing",
+        "url": "https://bing.com"
+        }
+    ]
+ },
+  {
+    "id": 4,  
+    "name": "Redes Sociales",
+    "subMenu": [
+        {
+        "id": 5,  
+        "name": "Youtube",
+        "url": "https://youtube.com"
+        },
+        {
+        "id": 6,  
+        "name": "Reddit",
+        "url": "https://reddit.com"
+        }
+    ]
+ },
+ {
+    "id": 7,  
+    "name": "Tiendas",
+    "subMenu": [
+        {
+        "id": 8,  
+        "name": "Amazon",
+        "url": "https://Amazon.com"
+        },
+        {
+        "id": 9,  
+        "name": "Ebay",
+        "url": "https://ebay.com"
+        }
+    ]
+ }
+]
